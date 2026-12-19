@@ -1,0 +1,27 @@
+{
+  "name": "context-war-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Klymb Vibe Code - Problem 1: Context War. Placement eligibility agent with minimal evidence citations.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "gen-cases": "python3 scripts/gen_cases.py",
+    "eval": "node scripts/eval.mjs",
+    "check": "next build && node scripts/check.mjs",
+    "review": "node scripts/gemini-review.mjs",
+    "mock-llm": "node scripts/mock-llm.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.9",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "@types/react": "19.1.12",
+    "@types/react-dom": "19.1.9",
+    "typescript": "5.8.3"
+  }
+}

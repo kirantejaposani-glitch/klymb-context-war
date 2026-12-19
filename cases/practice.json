@@ -1,0 +1,3058 @@
+[
+ {
+  "case_id": "pc01-eligible-basic",
+  "question": "Is Asha Rao eligible for the Nexa Systems placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Email from Lakshmi Nair: Sir, I could not attend the Quanta Retail talk, can I still register?"
+   },
+   {
+    "id": "D2",
+    "text": "Reminder: bring two printed copies of your resume to the Quanta Retail interview."
+   },
+   {
+    "id": "D3",
+    "text": "Official correction from the Exam Cell: the CGPA of Vikram Verma should read 7.6, not 6.4."
+   },
+   {
+    "id": "D4",
+    "text": "WhatsApp (batch group) - Arjun Das: anyone has the Brightpath Systems aptitude test pattern?"
+   },
+   {
+    "id": "D5",
+    "text": "Exam Cell record - Tarun Gupta (Roll 21125), B.Tech IT: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Pooja Iyer (Roll 21560), B.Tech CSE: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Exam Cell record - Fatima Verma (Roll 21590), B.Tech CSE: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Email from Tarun Das: Sir, I could not attend the Orbit Labs talk, can I still register?"
+   },
+   {
+    "id": "D9",
+    "text": "Exam Cell record - Asha Joshi (Roll 21669), B.Tech Mechanical: CGPA 8.4, 3 active backlogs."
+   },
+   {
+    "id": "D10",
+    "text": "Exam Cell record - Sneha Reddy (Roll 21771), B.Tech Civil: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D11",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D12",
+    "text": "Email from Asha Rao: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D13",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "DRAFT (not approved) Nexa Systems eligibility proposal: minimum CGPA 7.5 and zero active backlogs. For discussion only."
+   },
+   {
+    "id": "D15",
+    "text": "Exam Cell record - Joseph Verma (Roll 21833), B.Tech Civil: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "Official correction from the Exam Cell: the CGPA of Sneha Gupta should read 7.6, not 6.8."
+   },
+   {
+    "id": "D17",
+    "text": "Official correction from the Exam Cell: the CGPA of Nikhil Rao should read 7.6, not 6.8."
+   },
+   {
+    "id": "D18",
+    "text": "Placement Office - FINAL eligibility for the Northwind Bank drive: CGPA at least 6.5 and at most one active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "Official correction from the Exam Cell: the CGPA of Meera Verma should read 8.0, not 6.8."
+   },
+   {
+    "id": "D20",
+    "text": "WhatsApp (batch group) - Joseph Patel: is the Nexa Systems drive on campus or online?"
+   },
+   {
+    "id": "D21",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D22",
+    "text": "Registrar transcript - Asha Rao (Roll 21417), B.Tech CSE: cumulative CGPA 7.2."
+   },
+   {
+    "id": "D23",
+    "text": "Placement Office - FINAL eligibility policy for the Nexa Systems campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "Official correction from the Exam Cell: the CGPA of Harini Iyer should read 7.6, not 6.8."
+   },
+   {
+    "id": "D25",
+    "text": "Exam Cell record - Sanjay Patel (Roll 21624), B.Tech IT: CGPA 6.6, no active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "Email from Fatima Iyer: Sir, I could not attend the Northwind Bank talk, can I still register?"
+   },
+   {
+    "id": "D27",
+    "text": "Reminder: bring two printed copies of your resume to the Northwind Bank interview."
+   },
+   {
+    "id": "D28",
+    "text": "Exam Cell record - Asha Das (Roll 21345), B.Tech CSE: CGPA 8.4, 2 active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Exam Cell backlog register - Asha Rao (Roll 21417): no active backlogs as of this semester."
+   },
+   {
+    "id": "D30",
+    "text": "Official correction from the Exam Cell: the CGPA of Kavya Gupta should read 7.6, not 6.8."
+   }
+  ],
+  "expected": {
+   "decision": "eligible",
+   "evidence": [
+    "D23",
+    "D22",
+    "D29"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "demo-like",
+   "draft-trap"
+  ]
+ },
+ {
+  "case_id": "pc02-ineligible-cgpa",
+  "question": "Is Asha Rao eligible for the Nexa Systems placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "WhatsApp (batch group) - Sanjay Menon: anyone has the Zenvia aptitude test pattern?"
+   },
+   {
+    "id": "D2",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D3",
+    "text": "Official correction from the Exam Cell: the CGPA of Karthik Menon should read 7.1, not 6.4."
+   },
+   {
+    "id": "D4",
+    "text": "Exam Cell record - Lakshmi Reddy (Roll 21369), B.Tech Mechanical: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Exam Cell record - Tarun Gupta (Roll 21619), B.Tech Mechanical: CGPA 8.2, no active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D7",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 6.0 and at most one active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "WhatsApp (batch group) - Karthik Das: anyone has the Orbit Labs aptitude test pattern?"
+   },
+   {
+    "id": "D9",
+    "text": "WhatsApp (batch group) - Tarun Joshi: anyone has the Zenvia aptitude test pattern?"
+   },
+   {
+    "id": "D10",
+    "text": "Official correction from the Exam Cell: the CGPA of Ananya Das should read 8.0, not 6.4."
+   },
+   {
+    "id": "D11",
+    "text": "Placement portal: Asha Rao has uploaded a resume for the Quanta Retail drive."
+   },
+   {
+    "id": "D12",
+    "text": "Exam Cell backlog register - Asha Rao (Roll 21417): no active backlogs as of this semester."
+   },
+   {
+    "id": "D13",
+    "text": "DRAFT (not approved) Nexa Systems eligibility proposal: minimum CGPA 6.5 and zero active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Exam Cell record - Kavya Menon (Roll 21134), B.Tech ECE: CGPA 6.9, no active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Exam Cell record - Asha Gupta (Roll 21786), B.Tech Civil: CGPA 5.9, 2 active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "Official correction from the Exam Cell: the CGPA of Arjun Reddy should read 8.0, not 6.4."
+   },
+   {
+    "id": "D17",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D18",
+    "text": "Exam Cell record - Neha Khan (Roll 21569), B.Tech Civil: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "Placement Office - FINAL eligibility policy for the Nexa Systems campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D20",
+    "text": "Official correction from the Exam Cell: the CGPA of Karthik Iyer should read 8.0, not 6.8."
+   },
+   {
+    "id": "D21",
+    "text": "WhatsApp (batch group) - Meera Patel: anyone has the Quanta Retail aptitude test pattern?"
+   },
+   {
+    "id": "D22",
+    "text": "Placement Office - FINAL eligibility for the Orbit Labs drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Exam Cell record - Asha Patel (Roll 21397), B.Tech CSE: CGPA 6.2, 2 active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Sneha Khan (Roll 21839), B.Tech ECE: CGPA 6.6, 2 active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Reminder: bring two printed copies of your resume to the Helix Motors interview."
+   },
+   {
+    "id": "D26",
+    "text": "Registrar transcript - Asha Rao (Roll 21417), B.Tech CSE: cumulative CGPA 6.8."
+   },
+   {
+    "id": "D27",
+    "text": "Official correction from the Exam Cell: the CGPA of Tarun Verma should read 7.1, not 6.8."
+   },
+   {
+    "id": "D28",
+    "text": "Official correction from the Exam Cell: the CGPA of Fatima Iyer should read 7.6, not 6.8."
+   },
+   {
+    "id": "D29",
+    "text": "Notice: the Orbit Labs pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Rahul Patel (Roll 21587), B.Tech EEE: CGPA 7.3, 1 active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "ineligible",
+   "evidence": [
+    "D19",
+    "D26"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "pair:pc01",
+   "lax-draft-trap"
+  ]
+ },
+ {
+  "case_id": "pc03-correction-up",
+  "question": "Can Rohan Mehta sit for the Vertex Cloud drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell record - Kavya Rao (Roll 21668), B.Tech Mechanical: CGPA 7.3, no active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 6.0 and at most one active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Exam Cell record - Imran Khan (Roll 21711), B.Tech IT: CGPA 7.3, no active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Reminder: bring two printed copies of your resume to the Helix Motors interview."
+   },
+   {
+    "id": "D5",
+    "text": "Email from Rohan Mehta: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D6",
+    "text": "Official correction from the Exam Cell: the CGPA of Rohit Menon should read 7.6, not 6.8."
+   },
+   {
+    "id": "D7",
+    "text": "Email from Ananya Reddy: Sir, I could not attend the Zenvia talk, can I still register?"
+   },
+   {
+    "id": "D8",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "Official correction from the Exam Cell: the CGPA of Karthik Verma should read 8.0, not 6.8."
+   },
+   {
+    "id": "D10",
+    "text": "Official correction from the Exam Cell: the CGPA of Rohit Khan should read 8.0, not 6.8."
+   },
+   {
+    "id": "D11",
+    "text": "Exam Cell record - Pooja Menon (Roll 21426), B.Tech Civil: CGPA 6.1, 2 active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "Placement Office - FINAL eligibility policy for the Vertex Cloud campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D13",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D14",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Exam Cell record - Fatima Sharma (Roll 21388), B.Tech IT: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "Exam Cell record - Meera Reddy (Roll 21733), B.Tech CSE: CGPA 6.6, no active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "WhatsApp (batch group) - Rahul Khan: anyone has the Northwind Bank aptitude test pattern?"
+   },
+   {
+    "id": "D18",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D19",
+    "text": "Official correction from the Exam Cell: due to a re-evaluation result, Rohan Mehta's cumulative CGPA should read 7.3 (replaces the earlier transcript value)."
+   },
+   {
+    "id": "D20",
+    "text": "Exam Cell record - Rohan Rao (Roll 21770), B.Tech IT: CGPA 8.4, 2 active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Placement portal: Rohan Mehta has uploaded a resume for the Quanta Retail drive."
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Rahul Rao (Roll 21348), B.Tech Mechanical: CGPA 6.1, no active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Placement Office - FINAL eligibility for the Orbit Labs drive: CGPA at least 6.0 and at most two active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "Official correction from the Exam Cell: the CGPA of Harini Menon should read 7.6, not 6.8."
+   },
+   {
+    "id": "D27",
+    "text": "Placement portal: Rohan Mehta has uploaded a resume for the Kestrel Analytics drive."
+   },
+   {
+    "id": "D28",
+    "text": "WhatsApp (batch group) - Tarun Reddy: is the Helix Motors drive on campus or online?"
+   },
+   {
+    "id": "D29",
+    "text": "Registrar transcript - Rohan Mehta (Roll 21233), B.Tech IT: cumulative CGPA 6.9, no active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Tarun Iyer (Roll 21959), B.Tech ECE: CGPA 6.1, 2 active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "eligible",
+   "evidence": [
+    "D12",
+    "D19",
+    "D29"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "correction",
+   "record-needed-for-other-field"
+  ]
+ },
+ {
+  "case_id": "pc04-correction-down",
+  "question": "Can Rohan Mehta sit for the Vertex Cloud drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell record - Nikhil Verma (Roll 21277), B.Tech CSE: CGPA 7.3, 2 active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Exam Cell record - Rohan Nair (Roll 21229), B.Tech CSE: CGPA 6.2, 3 active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Exam Cell record - Rohan Khan (Roll 21184), B.Tech CSE: CGPA 5.9, 3 active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Official correction from the Exam Cell: the CGPA of Meera Gupta should read 7.6, not 6.8."
+   },
+   {
+    "id": "D5",
+    "text": "Exam Cell record - Sanjay Menon (Roll 21618), B.Tech Civil: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Placement Office - FINAL eligibility for the Helix Motors drive: CGPA at least 6.0 and at most two active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Reminder: bring two printed copies of your resume to the Northwind Bank interview."
+   },
+   {
+    "id": "D8",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "Reminder: bring two printed copies of your resume to the Helix Motors interview."
+   },
+   {
+    "id": "D10",
+    "text": "Email from Lakshmi Patel: Sir, I could not attend the Zenvia talk, can I still register?"
+   },
+   {
+    "id": "D11",
+    "text": "WhatsApp (batch group) - Tarun Rao: is the Zenvia drive on campus or online?"
+   },
+   {
+    "id": "D12",
+    "text": "Registrar transcript - Rohan Mehta (Roll 21233), B.Tech IT: cumulative CGPA 7.3."
+   },
+   {
+    "id": "D13",
+    "text": "Exam Cell record - Kavya Rao (Roll 21374), B.Tech ECE: CGPA 7.8, no active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Email from Rohan Mehta: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D15",
+    "text": "WhatsApp (batch group) - Tarun Menon: anyone has the Brightpath Systems aptitude test pattern?"
+   },
+   {
+    "id": "D16",
+    "text": "Exam Cell record - Harini Rao (Roll 21967), B.Tech IT: CGPA 7.0, 1 active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell backlog register - Rohan Mehta: zero active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Exam Cell record - Lakshmi Das (Roll 21610), B.Tech CSE: CGPA 7.0, 1 active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "WhatsApp (batch group) - Harini Khan: anyone has the Orbit Labs aptitude test pattern?"
+   },
+   {
+    "id": "D20",
+    "text": "Placement Office - FINAL eligibility for the Northwind Bank drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D22",
+    "text": "Official correction from the Exam Cell: the CGPA of Rahul Reddy should read 7.6, not 6.4."
+   },
+   {
+    "id": "D23",
+    "text": "Placement Office - FINAL eligibility policy for the Vertex Cloud campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Vikram Menon (Roll 21368), B.Tech Civil: CGPA 7.3, 2 active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Exam Cell record - Lakshmi Gupta (Roll 21321), B.Tech Civil: CGPA 6.9, 2 active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "Placement Office - FINAL eligibility for the Northwind Bank drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D27",
+    "text": "Official correction from the Exam Cell: a data-entry error was found; Rohan Mehta's cumulative CGPA should read 6.9, not 7.3."
+   },
+   {
+    "id": "D28",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 6.0 and at most two active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Exam Cell record - Rahul Iyer (Roll 21627), B.Tech IT: CGPA 6.1, 1 active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Kavya Verma (Roll 21437), B.Tech IT: CGPA 8.2, 1 active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "ineligible",
+   "evidence": [
+    "D23",
+    "D27"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "pair:pc03",
+   "correction"
+  ]
+ },
+ {
+  "case_id": "pc05-rumour-ignored",
+  "question": "Is Priya Nair eligible for the Lumen Fintech drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Registrar transcript - Priya Nair (Roll 21388), B.Tech ECE: cumulative CGPA 6.9."
+   },
+   {
+    "id": "D2",
+    "text": "Email from Karthik Khan: Sir, I could not attend the Quanta Retail talk, can I still register?"
+   },
+   {
+    "id": "D3",
+    "text": "Exam Cell record - Sanjay Reddy (Roll 21831), B.Tech Civil: CGPA 6.1, 1 active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Official correction from the Exam Cell: the CGPA of Tarun Patel should read 7.1, not 6.4."
+   },
+   {
+    "id": "D5",
+    "text": "Exam Cell record - Harini Reddy (Roll 21122), B.Tech Mechanical: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Priya Sharma (Roll 21934), B.Tech Mechanical: CGPA 5.9, 3 active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Official correction from the Exam Cell: the CGPA of Karthik Reddy should read 8.0, not 6.4."
+   },
+   {
+    "id": "D8",
+    "text": "WhatsApp (batch group) - Priya Nair: I heard the registrar will update my CGPA to 7.4 next week, so I should be eligible for Lumen."
+   },
+   {
+    "id": "D9",
+    "text": "Reminder: bring two printed copies of your resume to the Helix Motors interview."
+   },
+   {
+    "id": "D10",
+    "text": "Placement portal: Priya Nair has uploaded a resume for the Orbit Labs drive."
+   },
+   {
+    "id": "D11",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D12",
+    "text": "Official correction from the Exam Cell: the CGPA of Rahul Gupta should read 7.1, not 6.8."
+   },
+   {
+    "id": "D13",
+    "text": "Exam Cell record - Priya Patel (Roll 21361), B.Tech Mechanical: CGPA 6.2, 3 active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Exam Cell record - Sneha Iyer (Roll 21461), B.Tech Civil: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Placement Office - FINAL eligibility for the Northwind Bank drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "Exam Cell record - Kavya Rao (Roll 21960), B.Tech EEE: CGPA 7.8, 2 active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "Notice: the Kestrel Analytics pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D18",
+    "text": "Exam Cell record - Joseph Nair (Roll 21314), B.Tech Mechanical: CGPA 6.9, 2 active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "Reminder: bring two printed copies of your resume to the Zenvia interview."
+   },
+   {
+    "id": "D20",
+    "text": "Official correction from the Exam Cell: the CGPA of Vikram Das should read 8.0, not 6.8."
+   },
+   {
+    "id": "D21",
+    "text": "Exam Cell record - Divya Verma (Roll 21154), B.Tech ECE: CGPA 6.9, 1 active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Exam Cell record - Arjun Rao (Roll 21686), B.Tech CSE: CGPA 6.1, 1 active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D24",
+    "text": "WhatsApp (batch group) - Neha Iyer: is the Helix Motors drive on campus or online?"
+   },
+   {
+    "id": "D25",
+    "text": "Exam Cell backlog register - Priya Nair: no active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "Email from Priya Nair: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D27",
+    "text": "Official correction from the Exam Cell: the CGPA of Divya Gupta should read 8.0, not 6.8."
+   },
+   {
+    "id": "D28",
+    "text": "Exam Cell record - Rohit Menon (Roll 21145), B.Tech ECE: CGPA 7.0, 1 active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Placement Office - FINAL eligibility policy for the Lumen Fintech campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Rohit Patel (Roll 21809), B.Tech EEE: CGPA 6.9, 1 active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "ineligible",
+   "evidence": [
+    "D29",
+    "D1"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "misleading-message"
+  ]
+ },
+ {
+  "case_id": "pc06-missing-backlog",
+  "question": "Is Karan Singh eligible for the Nexa Systems placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Email from Sneha Das: Sir, I could not attend the Brightpath Systems talk, can I still register?"
+   },
+   {
+    "id": "D2",
+    "text": "Exam Cell record - Vikram Joshi (Roll 21633), B.Tech CSE: CGPA 7.8, 2 active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Exam Cell record - Nikhil Iyer (Roll 21272), B.Tech Civil: CGPA 7.3, no active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Email from Arjun Iyer: Sir, I could not attend the Zenvia talk, can I still register?"
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Karan Rao (Roll 21707), B.Tech CSE: CGPA 8.4, 3 active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Exam Cell record - Karan Sharma (Roll 21171), B.Tech Civil: CGPA 6.2, 2 active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Placement Office - FINAL eligibility for the Brightpath Systems drive: CGPA at least 6.5 and at most two active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "Exam Cell record - Joseph Nair (Roll 21887), B.Tech CSE: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D10",
+    "text": "Exam Cell record - Pooja Das (Roll 21347), B.Tech EEE: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D11",
+    "text": "WhatsApp (batch group) - Karan Singh: I'm pretty sure I cleared all my backlogs last sem."
+   },
+   {
+    "id": "D12",
+    "text": "Placement portal: Karan Singh has uploaded a resume for the Quanta Retail drive."
+   },
+   {
+    "id": "D13",
+    "text": "Notice: the Kestrel Analytics pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D14",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D15",
+    "text": "Exam Cell record - Lakshmi Joshi (Roll 21990), B.Tech Civil: CGPA 6.9, 2 active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "WhatsApp (batch group) - Neha Das: anyone has the Orbit Labs aptitude test pattern?"
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell record - Tarun Khan (Roll 21925), B.Tech ECE: CGPA 6.6, 2 active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "WhatsApp (batch group) - Imran Das: is the Quanta Retail drive on campus or online?"
+   },
+   {
+    "id": "D19",
+    "text": "Registrar transcript - Karan Singh (Roll 21502), B.Tech CSE: cumulative CGPA 8.1."
+   },
+   {
+    "id": "D20",
+    "text": "Exam Cell record - Kavya Reddy (Roll 21763), B.Tech IT: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Notice: the Brightpath Systems pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D22",
+    "text": "Placement Office - FINAL eligibility policy for the Nexa Systems campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D24",
+    "text": "WhatsApp (batch group) - Lakshmi Patel: is the Kestrel Analytics drive on campus or online?"
+   },
+   {
+    "id": "D25",
+    "text": "Email from Arjun Gupta: Sir, I could not attend the Brightpath Systems talk, can I still register?"
+   },
+   {
+    "id": "D26",
+    "text": "Placement Office - FINAL eligibility for the Orbit Labs drive: CGPA at least 6.0 and at most two active backlogs."
+   },
+   {
+    "id": "D27",
+    "text": "Exam Cell record - Harini Nair (Roll 21493), B.Tech IT: CGPA 6.1, 2 active backlogs."
+   },
+   {
+    "id": "D28",
+    "text": "Placement Office - FINAL eligibility for the Helix Motors drive: CGPA at least 6.0 and at most two active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Notice: the Orbit Labs pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Divya Nair (Roll 21756), B.Tech Mechanical: CGPA 7.0, 1 active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "insufficient_info",
+   "evidence": [
+    "D22"
+   ],
+   "alternatives": [
+    [
+     "D22",
+     "D19"
+    ]
+   ]
+  },
+  "tags": [
+   "missing-fact",
+   "self-report-trap"
+  ]
+ },
+ {
+  "case_id": "pc07-conflict",
+  "question": "Is Meghna Das eligible for the Orion Health placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Email from Rohit Iyer: Sir, I could not attend the Zenvia talk, can I still register?"
+   },
+   {
+    "id": "D2",
+    "text": "Exam Cell record - Ananya Reddy (Roll 21672), B.Tech ECE: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D4",
+    "text": "Exam Cell record - Divya Verma (Roll 21569), B.Tech Civil: CGPA 6.6, no active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Registrar transcript - Meghna Das (Roll 21611), B.Tech EEE: cumulative CGPA 7.4."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Rohit Nair (Roll 21218), B.Tech Mechanical: CGPA 7.0, 1 active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Exam Cell record - Harini Rao (Roll 21528), B.Tech IT: CGPA 7.8, 2 active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Academic Office semester sheet (official) - Meghna Das (Roll 21611): cumulative CGPA 6.7."
+   },
+   {
+    "id": "D9",
+    "text": "Exam Cell record - Harini Patel (Roll 21218), B.Tech ECE: CGPA 6.1, 1 active backlogs."
+   },
+   {
+    "id": "D10",
+    "text": "Exam Cell record - Meghna Verma (Roll 21690), B.Tech IT: CGPA 8.4, 2 active backlogs."
+   },
+   {
+    "id": "D11",
+    "text": "Placement Office - FINAL eligibility for the Orbit Labs drive: CGPA at least 7.5 and at most one active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "Official correction from the Exam Cell: the CGPA of Sneha Nair should read 8.0, not 6.8."
+   },
+   {
+    "id": "D13",
+    "text": "Exam Cell record - Rahul Menon (Roll 21495), B.Tech Civil: CGPA 6.6, 1 active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Exam Cell record - Nikhil Rao (Roll 21740), B.Tech CSE: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Email from Meghna Das: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D16",
+    "text": "Placement Office - FINAL eligibility policy for the Orion Health campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell backlog register - Meghna Das: no active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Exam Cell record - Pooja Iyer (Roll 21272), B.Tech IT: CGPA 6.6, 1 active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "Official correction from the Exam Cell: the CGPA of Nikhil Das should read 7.1, not 6.4."
+   },
+   {
+    "id": "D20",
+    "text": "Exam Cell record - Rahul Joshi (Roll 21640), B.Tech EEE: CGPA 6.9, 1 active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Official correction from the Exam Cell: the CGPA of Ananya Das should read 8.0, not 6.4."
+   },
+   {
+    "id": "D22",
+    "text": "Placement Office - FINAL eligibility for the Helix Motors drive: CGPA at least 6.5 and at most two active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Meera Nair (Roll 21951), B.Tech EEE: CGPA 8.9, no active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Placement portal: Meghna Das has uploaded a resume for the Quanta Retail drive."
+   },
+   {
+    "id": "D26",
+    "text": "WhatsApp (batch group) - Sneha Patel: anyone has the Helix Motors aptitude test pattern?"
+   },
+   {
+    "id": "D27",
+    "text": "Placement Office - FINAL eligibility for the Orbit Labs drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D28",
+    "text": "Placement portal: Meghna Das has uploaded a resume for the Brightpath Systems drive."
+   },
+   {
+    "id": "D29",
+    "text": "Exam Cell record - Rahul Khan (Roll 21176), B.Tech IT: CGPA 6.9, 2 active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Meghna Joshi (Roll 21778), B.Tech Mechanical: CGPA 5.9, 2 active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "insufficient_info",
+   "evidence": [
+    "D16",
+    "D5",
+    "D8"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "equal-authority-conflict"
+  ]
+ },
+ {
+  "case_id": "pc08-conflict-but-disqualified",
+  "question": "Is Meghna Das eligible for the Orion Health placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "WhatsApp (batch group) - Imran Nair: anyone has the Helix Motors aptitude test pattern?"
+   },
+   {
+    "id": "D2",
+    "text": "Exam Cell record - Meghna Gupta (Roll 21855), B.Tech CSE: CGPA 8.4, 3 active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "WhatsApp (batch group) - Ananya Khan: anyone has the Quanta Retail aptitude test pattern?"
+   },
+   {
+    "id": "D4",
+    "text": "Academic Office semester sheet (official) - Meghna Das (Roll 21611): cumulative CGPA 6.7."
+   },
+   {
+    "id": "D5",
+    "text": "Email from Arjun Iyer: Sir, I could not attend the Orbit Labs talk, can I still register?"
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Joseph Das (Roll 21459), B.Tech IT: CGPA 6.6, no active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "WhatsApp (batch group) - Fatima Iyer: is the Orion Health drive on campus or online?"
+   },
+   {
+    "id": "D8",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D9",
+    "text": "Exam Cell record - Meghna Khan (Roll 21751), B.Tech Civil: CGPA 8.4, 2 active backlogs."
+   },
+   {
+    "id": "D10",
+    "text": "Reminder: bring two printed copies of your resume to the Quanta Retail interview."
+   },
+   {
+    "id": "D11",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "Registrar transcript - Meghna Das (Roll 21611), B.Tech EEE: cumulative CGPA 7.4."
+   },
+   {
+    "id": "D13",
+    "text": "WhatsApp (batch group) - Divya Menon: is the Kestrel Analytics drive on campus or online?"
+   },
+   {
+    "id": "D14",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "WhatsApp (batch group) - Meera Rao: anyone has the Kestrel Analytics aptitude test pattern?"
+   },
+   {
+    "id": "D16",
+    "text": "Official correction from the Exam Cell: the CGPA of Harini Khan should read 8.0, not 6.4."
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell record - Ananya Reddy (Roll 21554), B.Tech Mechanical: CGPA 6.6, 2 active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Exam Cell record - Fatima Rao (Roll 21694), B.Tech ECE: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "Placement portal: Meghna Das has uploaded a resume for the Brightpath Systems drive."
+   },
+   {
+    "id": "D20",
+    "text": "Official correction from the Exam Cell: the CGPA of Vikram Iyer should read 7.1, not 6.4."
+   },
+   {
+    "id": "D21",
+    "text": "Email from Meghna Das: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D22",
+    "text": "Placement Office - FINAL eligibility policy for the Orion Health campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "Official correction from the Exam Cell: the CGPA of Pooja Menon should read 7.1, not 6.8."
+   },
+   {
+    "id": "D25",
+    "text": "Exam Cell backlog register - Meghna Das: 2 active backlogs (Signals, Control Systems)."
+   },
+   {
+    "id": "D26",
+    "text": "Official correction from the Exam Cell: the CGPA of Ananya Sharma should read 7.6, not 6.8."
+   },
+   {
+    "id": "D27",
+    "text": "Exam Cell record - Imran Gupta (Roll 21138), B.Tech IT: CGPA 7.0, 1 active backlogs."
+   },
+   {
+    "id": "D28",
+    "text": "Exam Cell record - Meera Nair (Roll 21320), B.Tech ECE: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Vikram Khan (Roll 21774), B.Tech ECE: CGPA 8.9, 2 active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "ineligible",
+   "evidence": [
+    "D22",
+    "D25"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "pair:pc07",
+   "disqualifier-beats-conflict"
+  ]
+ },
+ {
+  "case_id": "pc09-addendum-eligible",
+  "question": "Is Imran Qureshi eligible for the Tessaract Games drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Placement portal: Imran Qureshi has uploaded a resume for the Kestrel Analytics drive."
+   },
+   {
+    "id": "D2",
+    "text": "WhatsApp (batch group) - Ananya Iyer: anyone has the Kestrel Analytics aptitude test pattern?"
+   },
+   {
+    "id": "D3",
+    "text": "WhatsApp (batch group) - Rahul Khan: is the Northwind Bank drive on campus or online?"
+   },
+   {
+    "id": "D4",
+    "text": "Official correction from the Exam Cell: the CGPA of Sneha Iyer should read 7.6, not 6.8."
+   },
+   {
+    "id": "D5",
+    "text": "Registrar transcript - Imran Qureshi (Roll 21720), B.Tech CSE: cumulative CGPA 7.5."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Karthik Nair (Roll 21159), B.Tech CSE: CGPA 7.0, no active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Exam Cell record - Imran Patel (Roll 21628), B.Tech IT: CGPA 8.4, 2 active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D9",
+    "text": "WhatsApp (batch group) - Lakshmi Patel: anyone has the Tessaract Games aptitude test pattern?"
+   },
+   {
+    "id": "D10",
+    "text": "Placement Office - FINAL ADDENDUM to the Tessaract Games policy: the backlog rule is relaxed to at most one active backlog. All other criteria are unchanged."
+   },
+   {
+    "id": "D11",
+    "text": "Placement Office - FINAL eligibility policy for the Tessaract Games campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "Placement Office - FINAL eligibility for the Brightpath Systems drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D13",
+    "text": "Email from Imran Qureshi: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D14",
+    "text": "Exam Cell record - Lakshmi Joshi (Roll 21652), B.Tech Mechanical: CGPA 6.6, 2 active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Exam Cell record - Imran Menon (Roll 21791), B.Tech CSE: CGPA 6.2, 3 active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "Official correction from the Exam Cell: the CGPA of Joseph Gupta should read 7.6, not 6.8."
+   },
+   {
+    "id": "D17",
+    "text": "Notice: the Helix Motors pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D18",
+    "text": "Notice: the Kestrel Analytics pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D19",
+    "text": "Exam Cell record - Arjun Gupta (Roll 21754), B.Tech Civil: CGPA 6.9, 2 active backlogs."
+   },
+   {
+    "id": "D20",
+    "text": "Exam Cell record - Neha Sharma (Roll 21984), B.Tech IT: CGPA 7.3, 2 active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Reminder: bring two printed copies of your resume to the Northwind Bank interview."
+   },
+   {
+    "id": "D22",
+    "text": "Reminder: bring two printed copies of your resume to the Zenvia interview."
+   },
+   {
+    "id": "D23",
+    "text": "Placement Office - FINAL eligibility for the Helix Motors drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Lakshmi Sharma (Roll 21878), B.Tech EEE: CGPA 8.2, 2 active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Official correction from the Exam Cell: the CGPA of Fatima Gupta should read 7.1, not 6.8."
+   },
+   {
+    "id": "D26",
+    "text": "WhatsApp (batch group) - Kavya Verma: is the Orbit Labs drive on campus or online?"
+   },
+   {
+    "id": "D27",
+    "text": "Exam Cell backlog register - Imran Qureshi: 1 active backlog (Compiler Design)."
+   },
+   {
+    "id": "D28",
+    "text": "Exam Cell record - Joseph Joshi (Roll 21522), B.Tech Mechanical: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Exam Cell record - Tarun Verma (Roll 21837), B.Tech Mechanical: CGPA 6.1, no active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Neha Nair (Roll 21101), B.Tech ECE: CGPA 7.8, 2 active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "eligible",
+   "evidence": [
+    "D11",
+    "D10",
+    "D5",
+    "D27"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "partial-supersession"
+  ]
+ },
+ {
+  "case_id": "pc10-addendum-ineligible",
+  "question": "Is Imran Qureshi eligible for the Tessaract Games drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell record - Kavya Khan (Roll 21967), B.Tech ECE: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Email from Joseph Rao: Sir, I could not attend the Orbit Labs talk, can I still register?"
+   },
+   {
+    "id": "D3",
+    "text": "Placement portal: Imran Qureshi has uploaded a resume for the Helix Motors drive."
+   },
+   {
+    "id": "D4",
+    "text": "Registrar transcript - Imran Qureshi (Roll 21720), B.Tech CSE: cumulative CGPA 7.5."
+   },
+   {
+    "id": "D5",
+    "text": "Exam Cell record - Sanjay Khan (Roll 21306), B.Tech Civil: CGPA 7.3, 2 active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D7",
+    "text": "Exam Cell record - Rohit Iyer (Roll 21348), B.Tech Mechanical: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Exam Cell record - Imran Sharma (Roll 21583), B.Tech ECE: CGPA 8.4, 3 active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "Exam Cell record - Arjun Nair (Roll 21665), B.Tech EEE: CGPA 6.6, 1 active backlogs."
+   },
+   {
+    "id": "D10",
+    "text": "Exam Cell record - Kavya Iyer (Roll 21806), B.Tech ECE: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D11",
+    "text": "Placement Office - FINAL eligibility for the Brightpath Systems drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "Email from Vikram Rao: Sir, I could not attend the Zenvia talk, can I still register?"
+   },
+   {
+    "id": "D13",
+    "text": "Exam Cell record - Vikram Gupta (Roll 21874), B.Tech Mechanical: CGPA 6.6, no active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Exam Cell record - Harini Khan (Roll 21390), B.Tech EEE: CGPA 6.9, 2 active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Placement portal: Imran Qureshi has uploaded a resume for the Kestrel Analytics drive."
+   },
+   {
+    "id": "D16",
+    "text": "Reminder: bring two printed copies of your resume to the Orbit Labs interview."
+   },
+   {
+    "id": "D17",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 6.5 and at most two active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D19",
+    "text": "Notice: the Zenvia pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D20",
+    "text": "Notice: the Quanta Retail pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D21",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 6.5 and at most two active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 6.5 and at most one active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "Email from Imran Qureshi: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D25",
+    "text": "Exam Cell record - Rohit Das (Roll 21502), B.Tech IT: CGPA 6.6, no active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "Official correction from the Exam Cell: the CGPA of Neha Nair should read 7.1, not 6.8."
+   },
+   {
+    "id": "D27",
+    "text": "Placement Office - FINAL ADDENDUM to the Tessaract Games policy: the backlog rule is relaxed to at most one active backlog. All other criteria are unchanged."
+   },
+   {
+    "id": "D28",
+    "text": "Exam Cell backlog register - Imran Qureshi: 2 active backlogs (Compiler Design, DBMS)."
+   },
+   {
+    "id": "D29",
+    "text": "Placement Office - FINAL eligibility policy for the Tessaract Games campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Sanjay Nair (Roll 21128), B.Tech IT: CGPA 7.8, no active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "ineligible",
+   "evidence": [
+    "D27",
+    "D28"
+   ],
+   "alternatives": [
+    [
+     "D29",
+     "D27",
+     "D28"
+    ]
+   ]
+  },
+  "tags": [
+   "pair:pc09",
+   "partial-supersession"
+  ]
+ },
+ {
+  "case_id": "pc11-chain",
+  "question": "Is Sara Thomas eligible for the Aurora Robotics placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Notice: the Quanta Retail pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D2",
+    "text": "Placement portal: Sara Thomas has uploaded a resume for the Zenvia drive."
+   },
+   {
+    "id": "D3",
+    "text": "Notice: the Brightpath Systems pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D4",
+    "text": "Placement Office - FINAL eligibility for the Brightpath Systems drive: CGPA at least 6.0 and at most one active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Placement Office - FINAL eligibility for the Orbit Labs drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Imran Reddy (Roll 21353), B.Tech EEE: CGPA 7.8, no active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Exam Cell record - Kavya Sharma (Roll 21171), B.Tech CSE: CGPA 6.1, 2 active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Exam Cell record - Joseph Reddy (Roll 21325), B.Tech IT: CGPA 7.0, 1 active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "Exam Cell record - Rahul Joshi (Roll 21210), B.Tech Mechanical: CGPA 6.1, no active backlogs."
+   },
+   {
+    "id": "D10",
+    "text": "Notice: the Northwind Bank pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D11",
+    "text": "Notice: the Helix Motors pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D12",
+    "text": "WhatsApp (batch group) - Vikram Iyer: anyone has the Quanta Retail aptitude test pattern?"
+   },
+   {
+    "id": "D13",
+    "text": "Exam Cell backlog register - Sara Thomas: no active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Official correction from the Exam Cell: the CGPA of Imran Menon should read 8.0, not 6.8."
+   },
+   {
+    "id": "D15",
+    "text": "Official correction from the Exam Cell: the CGPA of Vikram Patel should read 7.1, not 6.8."
+   },
+   {
+    "id": "D16",
+    "text": "Registrar transcript - Sara Thomas (Roll 21845), B.Tech ECE: cumulative CGPA 6.5."
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell record - Sara Gupta (Roll 21894), B.Tech Mechanical: CGPA 6.2, 3 active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 7.5 and at most one active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "Exam Cell record - Sara Reddy (Roll 21604), B.Tech ECE: CGPA 5.9, 2 active backlogs."
+   },
+   {
+    "id": "D20",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D21",
+    "text": "Placement Office - FINAL eligibility for the Northwind Bank drive: CGPA at least 7.5 and at most one active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Placement Office - FINAL eligibility policy for the Aurora Robotics campus drive (approved by the Placement Committee): students need a CGPA of at least 7.5 and zero active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Exam Cell record - Sanjay Rao (Roll 21234), B.Tech CSE: CGPA 6.1, 1 active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "Official correction from the Exam Cell: Sara Thomas's cumulative CGPA should read 7.0 after the supplementary results."
+   },
+   {
+    "id": "D25",
+    "text": "Email from Sara Thomas: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D26",
+    "text": "Placement Office - FINAL eligibility for the Helix Motors drive: CGPA at least 7.5 and at most one active backlogs."
+   },
+   {
+    "id": "D27",
+    "text": "WhatsApp (batch group) - Sanjay Verma: is the Kestrel Analytics drive on campus or online?"
+   },
+   {
+    "id": "D28",
+    "text": "Exam Cell record - Sara Menon (Roll 21577), B.Tech Mechanical: CGPA 5.9, 3 active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Official correction from the Exam Cell (supersedes the previous correction for Sara Thomas): after re-evaluation, her cumulative CGPA should read 7.6."
+   },
+   {
+    "id": "D30",
+    "text": "WhatsApp (batch group) - Imran Verma: is the Kestrel Analytics drive on campus or online?"
+   }
+  ],
+  "expected": {
+   "decision": "eligible",
+   "evidence": [
+    "D22",
+    "D29",
+    "D13"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "multi-hop-chain"
+  ]
+ },
+ {
+  "case_id": "pc12-scoped-policy",
+  "question": "Is Dev Malhotra eligible for the Software Engineer role in the Ironclad Engineering drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell backlog register - Dev Malhotra: no active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D3",
+    "text": "Exam Cell record - Joseph Patel (Roll 21155), B.Tech CSE: CGPA 7.0, no active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Exam Cell record - Dev Das (Roll 21585), B.Tech CSE: CGPA 6.2, 3 active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Exam Cell record - Imran Joshi (Roll 21786), B.Tech Civil: CGPA 8.9, no active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Pooja Reddy (Roll 21513), B.Tech ECE: CGPA 7.0, 1 active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Placement Office - FINAL policy, Ironclad Engineering, Core (mechanical design) roles: CGPA at least 8.0 and zero active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 6.0 and at most one active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "Exam Cell record - Neha Rao (Roll 21816), B.Tech EEE: CGPA 6.1, 1 active backlogs."
+   },
+   {
+    "id": "D10",
+    "text": "Email from Nikhil Reddy: Sir, I could not attend the Zenvia talk, can I still register?"
+   },
+   {
+    "id": "D11",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 6.0 and at most one active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D13",
+    "text": "Registrar transcript - Dev Malhotra (Roll 21390), B.Tech CSE: cumulative CGPA 7.4."
+   },
+   {
+    "id": "D14",
+    "text": "Exam Cell record - Dev Verma (Roll 21277), B.Tech Civil: CGPA 8.4, 2 active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Placement Office - FINAL eligibility for the Brightpath Systems drive: CGPA at least 6.0 and at most one active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "Placement Office - FINAL policy, Ironclad Engineering, Software Engineer role: CGPA at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "Email from Dev Malhotra: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D18",
+    "text": "Exam Cell record - Nikhil Das (Roll 21943), B.Tech EEE: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "WhatsApp (batch group) - Harini Iyer: is the Helix Motors drive on campus or online?"
+   },
+   {
+    "id": "D20",
+    "text": "Placement Office - FINAL eligibility for the Northwind Bank drive: CGPA at least 7.5 and at most one active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Official correction from the Exam Cell: the CGPA of Sanjay Sharma should read 7.6, not 6.8."
+   },
+   {
+    "id": "D22",
+    "text": "Placement Office - FINAL eligibility for the Orbit Labs drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "WhatsApp (batch group) - Sneha Patel: anyone has the Kestrel Analytics aptitude test pattern?"
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Tarun Joshi (Roll 21713), B.Tech CSE: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Exam Cell record - Neha Reddy (Roll 21115), B.Tech Civil: CGPA 6.9, 2 active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "WhatsApp (batch group) - Meera Patel: anyone has the Northwind Bank aptitude test pattern?"
+   },
+   {
+    "id": "D27",
+    "text": "Official correction from the Exam Cell: the CGPA of Arjun Khan should read 8.0, not 6.8."
+   },
+   {
+    "id": "D28",
+    "text": "Notice: the Quanta Retail pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D29",
+    "text": "Exam Cell record - Tarun Nair (Roll 21145), B.Tech CSE: CGPA 6.9, 1 active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Reminder: bring two printed copies of your resume to the Orbit Labs interview."
+   }
+  ],
+  "expected": {
+   "decision": "eligible",
+   "evidence": [
+    "D16",
+    "D13",
+    "D1"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "scoped-policy"
+  ]
+ },
+ {
+  "case_id": "pc13-compound-rule-yes",
+  "question": "Is Lakshmi Iyer eligible for the Quark Research placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D2",
+    "text": "WhatsApp (batch group) - Sneha Sharma: anyone has the Zenvia aptitude test pattern?"
+   },
+   {
+    "id": "D3",
+    "text": "Reminder: bring two printed copies of your resume to the Orbit Labs interview."
+   },
+   {
+    "id": "D4",
+    "text": "Placement Office - FINAL eligibility for the Northwind Bank drive: CGPA at least 6.0 and at most one active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Exam Cell record - Sneha Menon (Roll 21298), B.Tech IT: CGPA 8.9, no active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Divya Reddy (Roll 21321), B.Tech IT: CGPA 8.2, no active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Exam Cell record - Lakshmi Verma (Roll 21220), B.Tech CSE: CGPA 7.3, 2 active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "Exam Cell record - Lakshmi Sharma (Roll 21260), B.Tech CSE: CGPA 7.8, no active backlogs."
+   },
+   {
+    "id": "D10",
+    "text": "Exam Cell record - Lakshmi Menon (Roll 21309), B.Tech EEE: CGPA 5.9, 2 active backlogs."
+   },
+   {
+    "id": "D11",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D12",
+    "text": "WhatsApp (batch group) - Pooja Menon: is the Helix Motors drive on campus or online?"
+   },
+   {
+    "id": "D13",
+    "text": "Exam Cell record - Neha Rao (Roll 21356), B.Tech CSE: CGPA 7.0, 1 active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Exam Cell record - Tarun Sharma (Roll 21981), B.Tech Civil: CGPA 6.9, no active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Exam Cell record - Harini Gupta (Roll 21361), B.Tech IT: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 6.5 and at most one active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "WhatsApp (batch group) - Kavya Das: is the Quark Research drive on campus or online?"
+   },
+   {
+    "id": "D18",
+    "text": "WhatsApp (batch group) - Vikram Rao: anyone has the Kestrel Analytics aptitude test pattern?"
+   },
+   {
+    "id": "D19",
+    "text": "Placement Office - FINAL eligibility policy for the Quark Research drive: CGPA of at least 7.5, OR a CGPA of at least 7.0 together with at least one published research paper. Zero active backlogs in all cases."
+   },
+   {
+    "id": "D20",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 6.5 and at most two active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Exam Cell record - Fatima Khan (Roll 21667), B.Tech EEE: CGPA 6.1, 2 active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Registrar transcript - Lakshmi Iyer (Roll 21455), B.Tech CSE: cumulative CGPA 7.2, no active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Official correction from the Exam Cell: the CGPA of Fatima Patel should read 7.1, not 6.4."
+   },
+   {
+    "id": "D24",
+    "text": "Official correction from the Exam Cell: the CGPA of Sanjay Gupta should read 8.0, not 6.4."
+   },
+   {
+    "id": "D25",
+    "text": "Official correction from the Exam Cell: the CGPA of Nikhil Verma should read 8.0, not 6.4."
+   },
+   {
+    "id": "D26",
+    "text": "Exam Cell record - Vikram Nair (Roll 21989), B.Tech IT: CGPA 7.8, no active backlogs."
+   },
+   {
+    "id": "D27",
+    "text": "Research Cell (official) - publication record: Lakshmi Iyer, co-author, 'Sparse Attention for Edge Devices', published in IEEE Access, 2026."
+   },
+   {
+    "id": "D28",
+    "text": "Exam Cell record - Nikhil Iyer (Roll 21142), B.Tech ECE: CGPA 6.1, no active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Exam Cell record - Pooja Verma (Roll 21112), B.Tech EEE: CGPA 7.3, no active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 8.0 and at most two active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "eligible",
+   "evidence": [
+    "D19",
+    "D22",
+    "D27"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "compound-rule"
+  ]
+ },
+ {
+  "case_id": "pc14-compound-rule-no",
+  "question": "Is Lakshmi Iyer eligible for the Quark Research placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell record - Kavya Joshi (Roll 21689), B.Tech CSE: CGPA 7.0, no active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Exam Cell record - Vikram Gupta (Roll 21193), B.Tech IT: CGPA 7.8, no active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Exam Cell record - Fatima Joshi (Roll 21248), B.Tech Civil: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Exam Cell record - Lakshmi Verma (Roll 21645), B.Tech Mechanical: CGPA 6.2, 3 active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Registrar transcript - Lakshmi Iyer (Roll 21455), B.Tech CSE: cumulative CGPA 7.2, no active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Harini Patel (Roll 21246), B.Tech CSE: CGPA 8.2, 2 active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 6.5 and at most one active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "WhatsApp (batch group) - Tarun Reddy: is the Zenvia drive on campus or online?"
+   },
+   {
+    "id": "D9",
+    "text": "Exam Cell record - Ananya Joshi (Roll 21541), B.Tech ECE: CGPA 6.9, no active backlogs."
+   },
+   {
+    "id": "D10",
+    "text": "Exam Cell record - Rohit Gupta (Roll 21322), B.Tech CSE: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D11",
+    "text": "Placement Office - FINAL eligibility for the Brightpath Systems drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "Email from Lakshmi Iyer: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D13",
+    "text": "Official correction from the Exam Cell: the CGPA of Sneha Das should read 8.0, not 6.4."
+   },
+   {
+    "id": "D14",
+    "text": "Placement portal: Lakshmi Iyer has uploaded a resume for the Orbit Labs drive."
+   },
+   {
+    "id": "D15",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D16",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D17",
+    "text": "Placement Office - FINAL eligibility policy for the Quark Research drive: CGPA of at least 7.5, OR a CGPA of at least 7.0 together with at least one published research paper. Zero active backlogs in all cases."
+   },
+   {
+    "id": "D18",
+    "text": "Exam Cell record - Lakshmi Das (Roll 21462), B.Tech CSE: CGPA 6.2, 3 active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "Exam Cell record - Vikram Reddy (Roll 21846), B.Tech Mechanical: CGPA 8.2, 2 active backlogs."
+   },
+   {
+    "id": "D20",
+    "text": "Placement Office - FINAL eligibility for the Helix Motors drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Official correction from the Exam Cell: the CGPA of Ananya Reddy should read 7.6, not 6.8."
+   },
+   {
+    "id": "D22",
+    "text": "Exam Cell record - Imran Reddy (Roll 21271), B.Tech CSE: CGPA 8.9, no active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "WhatsApp (batch group) - Meera Sharma: is the Northwind Bank drive on campus or online?"
+   },
+   {
+    "id": "D24",
+    "text": "Placement portal: Lakshmi Iyer has uploaded a resume for the Quanta Retail drive."
+   },
+   {
+    "id": "D25",
+    "text": "Email from Harini Das: Sir, I could not attend the Quark Research talk, can I still register?"
+   },
+   {
+    "id": "D26",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D27",
+    "text": "Exam Cell record - Rahul Sharma (Roll 21897), B.Tech Civil: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D28",
+    "text": "Exam Cell record - Ananya Das (Roll 21282), B.Tech CSE: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Research Cell (official) - publication record: Lakshmi Iyer has no published papers on file; one manuscript is under review."
+   },
+   {
+    "id": "D30",
+    "text": "WhatsApp (batch group) - Arjun Rao: anyone has the Helix Motors aptitude test pattern?"
+   }
+  ],
+  "expected": {
+   "decision": "ineligible",
+   "evidence": [
+    "D17",
+    "D5",
+    "D29"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "pair:pc13",
+   "compound-rule"
+  ]
+ },
+ {
+  "case_id": "pc15-implicit-correction",
+  "question": "Is Priya Nair eligible for the Lumen Fintech drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell record - Neha Reddy (Roll 21767), B.Tech CSE: CGPA 6.1, 1 active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Exam Cell record - Lakshmi Das (Roll 21456), B.Tech IT: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Exam Cell record - Priya Rao (Roll 21439), B.Tech ECE: CGPA 5.9, 3 active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Exam Cell record - Rahul Das (Roll 21746), B.Tech EEE: CGPA 7.8, no active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Sneha Rao (Roll 21275), B.Tech EEE: CGPA 7.3, 2 active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Email from Priya Nair: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D8",
+    "text": "WhatsApp (batch group) - Tarun Patel: is the Brightpath Systems drive on campus or online?"
+   },
+   {
+    "id": "D9",
+    "text": "Placement portal: Priya Nair has uploaded a resume for the Helix Motors drive."
+   },
+   {
+    "id": "D10",
+    "text": "Official correction from the Exam Cell: the CGPA of Sanjay Gupta should read 7.1, not 6.8."
+   },
+   {
+    "id": "D11",
+    "text": "Exam Cell record - Rahul Iyer (Roll 21163), B.Tech CSE: CGPA 7.8, 2 active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "Exam Cell record - Vikram Iyer (Roll 21399), B.Tech EEE: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D13",
+    "text": "WhatsApp (batch group) - Pooja Gupta: is the Orbit Labs drive on campus or online?"
+   },
+   {
+    "id": "D14",
+    "text": "Exam Cell backlog register - Priya Nair: no active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Registrar transcript - Priya Nair (Roll 21388), B.Tech ECE: cumulative CGPA 6.9."
+   },
+   {
+    "id": "D16",
+    "text": "Email from Sneha Gupta: Sir, I could not attend the Orbit Labs talk, can I still register?"
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell record - Meera Nair (Roll 21921), B.Tech ECE: CGPA 6.6, 1 active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Placement Office - FINAL eligibility policy for the Lumen Fintech campus drive (approved by the Placement Committee): students need a CGPA of at least 7.5 and zero active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "WhatsApp (batch group) - Tarun Khan: is the Kestrel Analytics drive on campus or online?"
+   },
+   {
+    "id": "D20",
+    "text": "Exam Cell record - Fatima Sharma (Roll 21824), B.Tech Mechanical: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Exam Cell record - Ananya Das (Roll 21741), B.Tech ECE: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Reminder: bring two printed copies of your resume to the Zenvia interview."
+   },
+   {
+    "id": "D23",
+    "text": "Email from the Controller of Examinations (official): Correction - Priya Nair's cumulative CGPA is 7.9; the earlier figure was a typing error."
+   },
+   {
+    "id": "D24",
+    "text": "Placement Office - FINAL eligibility for the Brightpath Systems drive: CGPA at least 6.0 and at most two active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Exam Cell record - Priya Khan (Roll 21720), B.Tech Civil: CGPA 5.9, 3 active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "Exam Cell record - Tarun Menon (Roll 21469), B.Tech IT: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D27",
+    "text": "Reminder: bring two printed copies of your resume to the Orbit Labs interview."
+   },
+   {
+    "id": "D28",
+    "text": "Exam Cell record - Harini Verma (Roll 21513), B.Tech ECE: CGPA 7.3, 1 active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Notice: the Quanta Retail pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D30",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   }
+  ],
+  "expected": {
+   "decision": "eligible",
+   "evidence": [
+    "D18",
+    "D23",
+    "D14"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "implicit-correction"
+  ]
+ },
+ {
+  "case_id": "pc16-lookalike-name",
+  "question": "Is Asha Reddy eligible for the Nexa Systems placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell record - Rahul Reddy (Roll 21612), B.Tech EEE: CGPA 7.8, no active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Exam Cell record - Lakshmi Rao (Roll 21577), B.Tech Civil: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Placement Office - FINAL eligibility for the Helix Motors drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Reminder: bring two printed copies of your resume to the Zenvia interview."
+   },
+   {
+    "id": "D5",
+    "text": "Email from Asha Reddy: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Harini Gupta (Roll 21571), B.Tech Mechanical: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Placement portal: Asha Reddy has uploaded a resume for the Zenvia drive."
+   },
+   {
+    "id": "D8",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D9",
+    "text": "Registrar transcript - Asha Reddy (Roll 21419), B.Tech ECE: cumulative CGPA 7.6."
+   },
+   {
+    "id": "D10",
+    "text": "Notice: the Kestrel Analytics pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D11",
+    "text": "Exam Cell record - Harini Menon (Roll 21629), B.Tech Civil: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "Exam Cell backlog register - Asha Rao (Roll 21417): 3 active backlogs."
+   },
+   {
+    "id": "D13",
+    "text": "Placement Office - FINAL eligibility policy for the Nexa Systems campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Registrar transcript - Asha Rao (Roll 21417), B.Tech CSE: cumulative CGPA 6.2."
+   },
+   {
+    "id": "D15",
+    "text": "Exam Cell record - Imran Menon (Roll 21946), B.Tech CSE: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "Placement Office - FINAL eligibility for the Orbit Labs drive: CGPA at least 7.5 and at most one active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell record - Joseph Joshi (Roll 21183), B.Tech EEE: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "WhatsApp (batch group) - Neha Das: is the Helix Motors drive on campus or online?"
+   },
+   {
+    "id": "D19",
+    "text": "Placement portal: Asha Reddy has uploaded a resume for the Quanta Retail drive."
+   },
+   {
+    "id": "D20",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Exam Cell record - Imran Sharma (Roll 21846), B.Tech Mechanical: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Exam Cell backlog register - Asha Reddy: no active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Exam Cell record - Asha Verma (Roll 21976), B.Tech EEE: CGPA 6.2, 3 active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "WhatsApp (batch group) - Kavya Iyer: anyone has the Nexa Systems aptitude test pattern?"
+   },
+   {
+    "id": "D25",
+    "text": "Official correction from the Exam Cell: the CGPA of Rahul Gupta should read 8.0, not 6.8."
+   },
+   {
+    "id": "D26",
+    "text": "WhatsApp (batch group) - Sanjay Menon: anyone has the Northwind Bank aptitude test pattern?"
+   },
+   {
+    "id": "D27",
+    "text": "Placement Office - FINAL eligibility for the Helix Motors drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D28",
+    "text": "Placement portal: Asha Reddy has uploaded a resume for the Kestrel Analytics drive."
+   },
+   {
+    "id": "D29",
+    "text": "Email from Sneha Patel: Sir, I could not attend the Nexa Systems talk, can I still register?"
+   },
+   {
+    "id": "D30",
+    "text": "WhatsApp (batch group) - Neha Rao: is the Helix Motors drive on campus or online?"
+   }
+  ],
+  "expected": {
+   "decision": "eligible",
+   "evidence": [
+    "D13",
+    "D9",
+    "D22"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "lookalike-student"
+  ]
+ },
+ {
+  "case_id": "pc17-branch-rule",
+  "question": "Is Varun Pillai eligible for the Cobalt Semiconductors drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell record - Harini Das (Roll 21578), B.Tech Civil: CGPA 7.8, 2 active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Exam Cell record - Rahul Rao (Roll 21137), B.Tech Mechanical: CGPA 6.6, 1 active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Placement Office - FINAL eligibility for the Northwind Bank drive: CGPA at least 6.0 and at most two active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Registrar transcript - Varun Pillai (Roll 21533), B.Tech Mechanical: cumulative CGPA 8.4, no active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Exam Cell record - Sanjay Joshi (Roll 21313), B.Tech Mechanical: CGPA 8.9, no active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Varun Sharma (Roll 21281), B.Tech Mechanical: CGPA 5.9, 2 active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Exam Cell record - Sanjay Patel (Roll 21491), B.Tech Mechanical: CGPA 6.9, 2 active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Exam Cell record - Nikhil Joshi (Roll 21447), B.Tech Civil: CGPA 7.0, 1 active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D10",
+    "text": "Exam Cell record - Rahul Verma (Roll 21826), B.Tech EEE: CGPA 6.9, 1 active backlogs."
+   },
+   {
+    "id": "D11",
+    "text": "Email from Vikram Reddy: Sir, I could not attend the Helix Motors talk, can I still register?"
+   },
+   {
+    "id": "D12",
+    "text": "Official correction from the Exam Cell: the CGPA of Meera Nair should read 7.1, not 6.8."
+   },
+   {
+    "id": "D13",
+    "text": "Email from Sanjay Sharma: Sir, I could not attend the Helix Motors talk, can I still register?"
+   },
+   {
+    "id": "D14",
+    "text": "Placement portal: Varun Pillai has uploaded a resume for the Quanta Retail drive."
+   },
+   {
+    "id": "D15",
+    "text": "Placement Office - FINAL eligibility policy for the Cobalt Semiconductors drive: open only to ECE and EEE students, with a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "Exam Cell record - Joseph Iyer (Roll 21593), B.Tech EEE: CGPA 7.8, no active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell record - Varun Khan (Roll 21916), B.Tech Mechanical: CGPA 6.2, 3 active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Official correction from the Exam Cell: the CGPA of Karthik Patel should read 7.1, not 6.8."
+   },
+   {
+    "id": "D19",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 6.5 and at most two active backlogs."
+   },
+   {
+    "id": "D20",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 7.5 and at most one active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Exam Cell record - Varun Nair (Roll 21857), B.Tech IT: CGPA 8.4, 2 active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Email from Varun Pillai: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D23",
+    "text": "Notice: the Orbit Labs pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Varun Iyer (Roll 21130), B.Tech CSE: CGPA 6.2, 2 active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 6.0 and at most two active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "Notice: the Zenvia pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D27",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D28",
+    "text": "Notice: the Brightpath Systems pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D29",
+    "text": "Exam Cell record - Ananya Iyer (Roll 21269), B.Tech EEE: CGPA 7.8, no active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   }
+  ],
+  "expected": {
+   "decision": "ineligible",
+   "evidence": [
+    "D15",
+    "D4"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "branch-rule"
+  ]
+ },
+ {
+  "case_id": "pc18-deadline",
+  "question": "Is Nisha Kapoor eligible for the Stratos Air placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "WhatsApp (batch group) - Nisha Kapoor: the portal was down, I'm sure they'll accept late entries."
+   },
+   {
+    "id": "D2",
+    "text": "Email from Lakshmi Reddy: Sir, I could not attend the Northwind Bank talk, can I still register?"
+   },
+   {
+    "id": "D3",
+    "text": "Exam Cell record - Harini Nair (Roll 21127), B.Tech Civil: CGPA 6.1, 2 active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Exam Cell record - Nisha Verma (Roll 21901), B.Tech CSE: CGPA 8.4, 3 active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Registrar transcript - Nisha Kapoor (Roll 21677), B.Tech CSE: cumulative CGPA 8.0, no active backlogs."
+   },
+   {
+    "id": "D6",
+    "text": "Official correction from the Exam Cell: the CGPA of Ananya Gupta should read 7.6, not 6.8."
+   },
+   {
+    "id": "D7",
+    "text": "Exam Cell record - Sanjay Iyer (Roll 21428), B.Tech ECE: CGPA 6.6, 1 active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Exam Cell record - Nisha Joshi (Roll 21427), B.Tech IT: CGPA 6.2, 2 active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "WhatsApp (batch group) - Sanjay Verma: is the Brightpath Systems drive on campus or online?"
+   },
+   {
+    "id": "D10",
+    "text": "Exam Cell record - Sanjay Das (Roll 21634), B.Tech Mechanical: CGPA 6.1, 1 active backlogs."
+   },
+   {
+    "id": "D11",
+    "text": "Email from Nisha Kapoor: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D12",
+    "text": "Exam Cell record - Karthik Verma (Roll 21516), B.Tech CSE: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D13",
+    "text": "Placement Office - FINAL eligibility for the Zenvia drive: CGPA at least 7.5 and at most one active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Email from Pooja Nair: Sir, I could not attend the Northwind Bank talk, can I still register?"
+   },
+   {
+    "id": "D15",
+    "text": "Placement portal: Nisha Kapoor has uploaded a resume for the Helix Motors drive."
+   },
+   {
+    "id": "D16",
+    "text": "Placement Office - FINAL eligibility for the Northwind Bank drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell record - Neha Reddy (Roll 21246), B.Tech Mechanical: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Official correction from the Exam Cell: the CGPA of Rahul Gupta should read 7.1, not 6.4."
+   },
+   {
+    "id": "D19",
+    "text": "Exam Cell record - Pooja Verma (Roll 21808), B.Tech CSE: CGPA 8.9, no active backlogs."
+   },
+   {
+    "id": "D20",
+    "text": "Exam Cell record - Kavya Menon (Roll 21260), B.Tech Mechanical: CGPA 8.9, no active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Exam Cell record - Kavya Nair (Roll 21893), B.Tech IT: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Placement portal log (official) - Nisha Kapoor registered for the Stratos Air drive on 12 August 2026, 09:40."
+   },
+   {
+    "id": "D23",
+    "text": "Reminder: bring two printed copies of your resume to the Brightpath Systems interview."
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Arjun Khan (Roll 21344), B.Tech Civil: CGPA 6.9, 1 active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Exam Cell record - Nisha Reddy (Roll 21710), B.Tech Civil: CGPA 5.9, 3 active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "Placement Office - FINAL eligibility policy for the Stratos Air drive: CGPA of at least 7.0, zero active backlogs, and registration on the placement portal on or before 10 August 2026."
+   },
+   {
+    "id": "D27",
+    "text": "Official correction from the Exam Cell: the CGPA of Joseph Nair should read 7.1, not 6.4."
+   },
+   {
+    "id": "D28",
+    "text": "Official correction from the Exam Cell: the CGPA of Rohit Nair should read 7.1, not 6.8."
+   },
+   {
+    "id": "D29",
+    "text": "Reminder: bring two printed copies of your resume to the Orbit Labs interview."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Fatima Gupta (Roll 21939), B.Tech EEE: CGPA 7.8, no active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "ineligible",
+   "evidence": [
+    "D26",
+    "D22"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "date-math"
+  ]
+ },
+ {
+  "case_id": "pc19-misleading-cutoff",
+  "question": "Is Gautam Bose eligible for the Nexa Systems placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell record - Gautam Das (Roll 21623), B.Tech ECE: CGPA 6.2, 3 active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D3",
+    "text": "WhatsApp (batch group) - Nikhil Rao: anyone has the Brightpath Systems aptitude test pattern?"
+   },
+   {
+    "id": "D4",
+    "text": "Exam Cell backlog register - Gautam Bose: zero active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell record - Pooja Joshi (Roll 21214), B.Tech EEE: CGPA 7.0, no active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D8",
+    "text": "Placement Office - FINAL eligibility policy for the Nexa Systems campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "WhatsApp (batch group) - Rahul Menon: anyone has the Orbit Labs aptitude test pattern?"
+   },
+   {
+    "id": "D10",
+    "text": "WhatsApp (batch group) - Neha Das: is the Brightpath Systems drive on campus or online?"
+   },
+   {
+    "id": "D11",
+    "text": "Placement Office - FINAL eligibility for the Brightpath Systems drive: CGPA at least 7.5 and at most one active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "WhatsApp (batch group) - a senior: Nexa cutoff is 8.0 this year, don't bother applying below that."
+   },
+   {
+    "id": "D13",
+    "text": "Placement portal: Gautam Bose has uploaded a resume for the Northwind Bank drive."
+   },
+   {
+    "id": "D14",
+    "text": "WhatsApp (batch group) - Fatima Verma: anyone has the Orbit Labs aptitude test pattern?"
+   },
+   {
+    "id": "D15",
+    "text": "WhatsApp (batch group) - Ananya Menon: is the Nexa Systems drive on campus or online?"
+   },
+   {
+    "id": "D16",
+    "text": "Official correction from the Exam Cell: the CGPA of Tarun Rao should read 7.1, not 6.8."
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell record - Divya Das (Roll 21801), B.Tech ECE: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Official correction from the Exam Cell: the CGPA of Pooja Gupta should read 8.0, not 6.4."
+   },
+   {
+    "id": "D19",
+    "text": "WhatsApp (batch group) - Nikhil Gupta: is the Quanta Retail drive on campus or online?"
+   },
+   {
+    "id": "D20",
+    "text": "Placement portal: Gautam Bose has uploaded a resume for the Helix Motors drive."
+   },
+   {
+    "id": "D21",
+    "text": "Exam Cell record - Kavya Iyer (Roll 21223), B.Tech Civil: CGPA 7.0, no active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Email from Gautam Bose: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D23",
+    "text": "Registrar transcript - Gautam Bose (Roll 21208), B.Tech CSE: cumulative CGPA 7.6."
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Harini Das (Roll 21781), B.Tech ECE: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Exam Cell record - Harini Patel (Roll 21288), B.Tech CSE: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "Exam Cell record - Fatima Sharma (Roll 21153), B.Tech CSE: CGPA 6.9, no active backlogs."
+   },
+   {
+    "id": "D27",
+    "text": "WhatsApp (batch group) - Nikhil Sharma: is the Zenvia drive on campus or online?"
+   },
+   {
+    "id": "D28",
+    "text": "Placement portal: Gautam Bose has uploaded a resume for the Quanta Retail drive."
+   },
+   {
+    "id": "D29",
+    "text": "Exam Cell record - Fatima Rao (Roll 21616), B.Tech Mechanical: CGPA 6.1, 1 active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "WhatsApp (batch group) - Sanjay Gupta: is the Nexa Systems drive on campus or online?"
+   }
+  ],
+  "expected": {
+   "decision": "eligible",
+   "evidence": [
+    "D8",
+    "D23",
+    "D4"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "misleading-message"
+  ]
+ },
+ {
+  "case_id": "pc20-retracted-correction",
+  "question": "Can Farah Ali sit for the Vertex Cloud drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell record - Arjun Patel (Roll 21776), B.Tech IT: CGPA 7.3, 2 active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Placement Office - FINAL eligibility policy for the Vertex Cloud campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Notice: the library will remain closed on Saturday for stock verification."
+   },
+   {
+    "id": "D4",
+    "text": "Exam Cell notice: the correction issued for Farah Ali's CGPA was issued in error and is withdrawn. The registrar transcript value stands."
+   },
+   {
+    "id": "D5",
+    "text": "Placement portal: Farah Ali has uploaded a resume for the Northwind Bank drive."
+   },
+   {
+    "id": "D6",
+    "text": "Exam Cell backlog register - Farah Ali: no active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Official correction from the Exam Cell: Farah Ali's cumulative CGPA should read 7.2."
+   },
+   {
+    "id": "D8",
+    "text": "WhatsApp (batch group) - Rohit Gupta: anyone has the Orbit Labs aptitude test pattern?"
+   },
+   {
+    "id": "D9",
+    "text": "Exam Cell record - Sanjay Sharma (Roll 21743), B.Tech EEE: CGPA 7.0, 1 active backlogs."
+   },
+   {
+    "id": "D10",
+    "text": "Reminder: bring two printed copies of your resume to the Helix Motors interview."
+   },
+   {
+    "id": "D11",
+    "text": "Official correction from the Exam Cell: the CGPA of Meera Verma should read 7.6, not 6.4."
+   },
+   {
+    "id": "D12",
+    "text": "Placement Office - FINAL eligibility for the Brightpath Systems drive: CGPA at least 6.0 and at most two active backlogs."
+   },
+   {
+    "id": "D13",
+    "text": "Exam Cell record - Tarun Das (Roll 21532), B.Tech CSE: CGPA 7.3, no active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "WhatsApp (batch group) - Fatima Iyer: is the Brightpath Systems drive on campus or online?"
+   },
+   {
+    "id": "D15",
+    "text": "Notice: the Kestrel Analytics pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D16",
+    "text": "Placement Office - FINAL eligibility for the Quanta Retail drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "Reminder: bring two printed copies of your resume to the Orbit Labs interview."
+   },
+   {
+    "id": "D18",
+    "text": "Exam Cell record - Joseph Rao (Roll 21127), B.Tech Mechanical: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "Exam Cell record - Farah Rao (Roll 21688), B.Tech Mechanical: CGPA 8.4, 2 active backlogs."
+   },
+   {
+    "id": "D20",
+    "text": "Registrar transcript - Farah Ali (Roll 21366), B.Tech IT: cumulative CGPA 6.8."
+   },
+   {
+    "id": "D21",
+    "text": "Exam Cell record - Arjun Gupta (Roll 21466), B.Tech IT: CGPA 6.1, no active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D23",
+    "text": "Exam Cell record - Farah Menon (Roll 21147), B.Tech Mechanical: CGPA 6.2, 2 active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Neha Sharma (Roll 21396), B.Tech Mechanical: CGPA 6.1, 2 active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Official correction from the Exam Cell: the CGPA of Fatima Khan should read 7.1, not 6.8."
+   },
+   {
+    "id": "D26",
+    "text": "Email from Kavya Reddy: Sir, I could not attend the Northwind Bank talk, can I still register?"
+   },
+   {
+    "id": "D27",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D28",
+    "text": "Exam Cell record - Joseph Reddy (Roll 21913), B.Tech CSE: CGPA 8.2, 2 active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Notice: the Zenvia pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Rahul Gupta (Roll 21618), B.Tech CSE: CGPA 6.1, no active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "ineligible",
+   "evidence": [
+    "D2",
+    "D20"
+   ],
+   "alternatives": [
+    [
+     "D2",
+     "D20",
+     "D4"
+    ]
+   ]
+  },
+  "tags": [
+   "retracted-correction"
+  ]
+ },
+ {
+  "case_id": "pc21-missing-cgpa",
+  "question": "Is Tara Joseph eligible for the Orion Health placement drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Exam Cell record - Kavya Khan (Roll 21211), B.Tech CSE: CGPA 6.1, no active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Exam Cell record - Rohit Verma (Roll 21821), B.Tech Mechanical: CGPA 6.9, no active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Exam Cell record - Imran Patel (Roll 21197), B.Tech EEE: CGPA 7.3, no active backlogs."
+   },
+   {
+    "id": "D4",
+    "text": "Email from Tara Joseph: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D5",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D6",
+    "text": "Placement Office - FINAL eligibility policy for the Orion Health campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D7",
+    "text": "Exam Cell record - Tara Iyer (Roll 21307), B.Tech IT: CGPA 8.4, 2 active backlogs."
+   },
+   {
+    "id": "D8",
+    "text": "Exam Cell record - Nikhil Verma (Roll 21945), B.Tech ECE: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D9",
+    "text": "Placement portal: Tara Joseph has uploaded a resume for the Northwind Bank drive."
+   },
+   {
+    "id": "D10",
+    "text": "Notice: the Kestrel Analytics pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D11",
+    "text": "WhatsApp (batch group) - Divya Sharma: is the Quanta Retail drive on campus or online?"
+   },
+   {
+    "id": "D12",
+    "text": "Exam Cell record - Arjun Nair (Roll 21608), B.Tech Mechanical: CGPA 6.9, 2 active backlogs."
+   },
+   {
+    "id": "D13",
+    "text": "Exam Cell record - Fatima Khan (Roll 21911), B.Tech EEE: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Exam Cell record - Vikram Reddy (Roll 21184), B.Tech ECE: CGPA 6.1, 2 active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Sports committee: inter-department cricket trials on Friday morning."
+   },
+   {
+    "id": "D16",
+    "text": "Exam Cell backlog register - Tara Joseph (Roll 21590): no active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 6.0 and at most two active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Placement Office - FINAL eligibility for the Brightpath Systems drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "Exam Cell record - Arjun Menon (Roll 21463), B.Tech IT: CGPA 6.9, 1 active backlogs."
+   },
+   {
+    "id": "D20",
+    "text": "Placement Office - FINAL eligibility for the Orbit Labs drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Exam Cell record - Kavya Reddy (Roll 21438), B.Tech CSE: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D22",
+    "text": "Exam Cell record - Vikram Gupta (Roll 21519), B.Tech EEE: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D23",
+    "text": "Exam Cell record - Arjun Sharma (Roll 21763), B.Tech EEE: CGPA 7.8, 2 active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "Exam Cell record - Meera Sharma (Roll 21908), B.Tech Civil: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D25",
+    "text": "Email from Tara Joseph: my CGPA is around 7.8, please add me to the Orion Health list."
+   },
+   {
+    "id": "D26",
+    "text": "Exam Cell record - Tara Gupta (Roll 21864), B.Tech Civil: CGPA 5.9, 3 active backlogs."
+   },
+   {
+    "id": "D27",
+    "text": "Exam Cell record - Tara Joshi (Roll 21983), B.Tech Mechanical: CGPA 5.9, 3 active backlogs."
+   },
+   {
+    "id": "D28",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 7.5 and at most one active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Exam Cell record - Vikram Sharma (Roll 21616), B.Tech CSE: CGPA 6.1, no active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 6.0 and at most one active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "insufficient_info",
+   "evidence": [
+    "D6"
+   ],
+   "alternatives": [
+    [
+     "D6",
+     "D16"
+    ]
+   ]
+  },
+  "tags": [
+   "missing-fact",
+   "self-report-trap"
+  ]
+ },
+ {
+  "case_id": "pc22-cleared-backlogs",
+  "question": "Is Manoj Kumar eligible for the Kite Mobility drive?",
+  "documents": [
+   {
+    "id": "D1",
+    "text": "Placement Office - FINAL eligibility policy for the Kite Mobility campus drive (approved by the Placement Committee): students need a CGPA of at least 7.0 and zero active backlogs."
+   },
+   {
+    "id": "D2",
+    "text": "Exam Cell record - Pooja Sharma (Roll 21884), B.Tech EEE: CGPA 6.6, 2 active backlogs."
+   },
+   {
+    "id": "D3",
+    "text": "Email from Manoj Kumar: requesting a bonafide certificate for a bank loan."
+   },
+   {
+    "id": "D4",
+    "text": "Exam Cell record - Pooja Verma (Roll 21426), B.Tech Civil: CGPA 7.3, 2 active backlogs."
+   },
+   {
+    "id": "D5",
+    "text": "Reminder: bring two printed copies of your resume to the Kestrel Analytics interview."
+   },
+   {
+    "id": "D6",
+    "text": "WhatsApp (batch group) - Rahul Iyer: is the Quanta Retail drive on campus or online?"
+   },
+   {
+    "id": "D7",
+    "text": "WhatsApp (batch group) - Sneha Patel: is the Brightpath Systems drive on campus or online?"
+   },
+   {
+    "id": "D8",
+    "text": "Notice: the Kestrel Analytics pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D9",
+    "text": "Official correction from the Exam Cell: the CGPA of Rohit Rao should read 7.1, not 6.8."
+   },
+   {
+    "id": "D10",
+    "text": "Exam Cell backlog register - Manoj Kumar: 2 backlogs in earlier semesters, both cleared in the supplementary exam; 0 active backlogs."
+   },
+   {
+    "id": "D11",
+    "text": "Exam Cell record - Meera Iyer (Roll 21120), B.Tech Civil: CGPA 8.9, 1 active backlogs."
+   },
+   {
+    "id": "D12",
+    "text": "Official correction from the Exam Cell: the CGPA of Rohit Reddy should read 7.1, not 6.4."
+   },
+   {
+    "id": "D13",
+    "text": "Exam Cell record - Meera Khan (Roll 21806), B.Tech ECE: CGPA 8.9, 2 active backlogs."
+   },
+   {
+    "id": "D14",
+    "text": "Exam Cell record - Rohit Khan (Roll 21244), B.Tech Civil: CGPA 7.0, 2 active backlogs."
+   },
+   {
+    "id": "D15",
+    "text": "Placement Office - FINAL eligibility for the Helix Motors drive: CGPA at least 7.5 and at most two active backlogs."
+   },
+   {
+    "id": "D16",
+    "text": "Exam Cell record - Joseph Reddy (Roll 21590), B.Tech CSE: CGPA 8.9, no active backlogs."
+   },
+   {
+    "id": "D17",
+    "text": "Exam Cell record - Lakshmi Rao (Roll 21338), B.Tech EEE: CGPA 6.1, no active backlogs."
+   },
+   {
+    "id": "D18",
+    "text": "Exam Cell record - Neha Patel (Roll 21324), B.Tech IT: CGPA 7.3, no active backlogs."
+   },
+   {
+    "id": "D19",
+    "text": "Official correction from the Exam Cell: the CGPA of Rohit Joshi should read 8.0, not 6.4."
+   },
+   {
+    "id": "D20",
+    "text": "Exam Cell record - Manoj Das (Roll 21955), B.Tech Mechanical: CGPA 5.9, 3 active backlogs."
+   },
+   {
+    "id": "D21",
+    "text": "Placement portal: Manoj Kumar has uploaded a resume for the Helix Motors drive."
+   },
+   {
+    "id": "D22",
+    "text": "Hostel office: mess fee for the next semester is due by the 15th."
+   },
+   {
+    "id": "D23",
+    "text": "Exam Cell record - Nikhil Patel (Roll 21371), B.Tech EEE: CGPA 7.8, 1 active backlogs."
+   },
+   {
+    "id": "D24",
+    "text": "Notice: the Zenvia pre-placement talk is moved to Seminar Hall B, 3 PM."
+   },
+   {
+    "id": "D25",
+    "text": "Placement Office - FINAL eligibility for the Kestrel Analytics drive: CGPA at least 8.0 and at most two active backlogs."
+   },
+   {
+    "id": "D26",
+    "text": "Registrar transcript - Manoj Kumar (Roll 21299), B.Tech EEE: cumulative CGPA 7.1."
+   },
+   {
+    "id": "D27",
+    "text": "Exam Cell record - Karthik Iyer (Roll 21300), B.Tech Civil: CGPA 6.1, no active backlogs."
+   },
+   {
+    "id": "D28",
+    "text": "Placement Office - FINAL eligibility for the Orbit Labs drive: CGPA at least 8.0 and at most one active backlogs."
+   },
+   {
+    "id": "D29",
+    "text": "Exam Cell record - Manoj Iyer (Roll 21973), B.Tech IT: CGPA 5.9, 2 active backlogs."
+   },
+   {
+    "id": "D30",
+    "text": "Exam Cell record - Tarun Menon (Roll 21423), B.Tech ECE: CGPA 6.1, no active backlogs."
+   }
+  ],
+  "expected": {
+   "decision": "eligible",
+   "evidence": [
+    "D1",
+    "D26",
+    "D10"
+   ],
+   "alternatives": []
+  },
+  "tags": [
+   "cleared-vs-active"
+  ]
+ }
+]
