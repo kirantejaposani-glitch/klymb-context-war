@@ -45,6 +45,33 @@ export default function Home() {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const [showNoise, setShowNoise] = useState(false);
+  type SuiteRow = { id: string; expected: string; got: string; score: number; engine: string; ms: number };
+  const [suite, setSuite] = useState<SuiteRow[]>([]);
+  const [suiteBusy, setSuiteBusy] = useState(false);
+
+  // Runs every practice case against /api/analyze, paced for the Gemini free tier, and scores each with the official formula.
+  async function runAll() {
+    setSuiteBusy(true);
+    setSuite([]);
+    const rows: SuiteRow[] = [];
+    for (const c of CASES) {
+      const t0 = Date.now();
+      let row: SuiteRow;
+      try {
+        const r = await fetch("/api/analyze", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(stripExpected(c)) });
+        const a = (await r.json()) as Result;
+        const s = c.expected ? scoreCase({ decision: a.decision, evidence: a.evidence }, c.expected, c.documents.map((d) => String(d.id))) : null;
+        row = { id: c.case_id, expected: c.expected ? `${c.expected.decision} ${c.expected.evidence.join(",")}` : "", got: `${a.decision} ${(a.evidence || []).join(",")}`, score: s ? Math.round(s.total * 10) / 10 : 0, engine: a.engine, ms: Date.now() - t0 };
+      } catch (e) {
+        row = { id: c.case_id, expected: "", got: `error: ${(e as Error).message}`, score: 0, engine: "error", ms: Date.now() - t0 };
+      }
+      rows.push(row);
+      setSuite([...rows]);
+      const wait = 6500 - (Date.now() - t0);
+      if (wait > 0) await new Promise((res) => setTimeout(res, wait));
+    }
+    setSuiteBusy(false);
+  }
 
   const current = CASES.find((c) => c.case_id === pick);
 
@@ -193,6 +220,34 @@ export default function Home() {
           </section>
         </>
       )}
+
+      <section className="panel">
+        <div className="row">
+          <h3 style={{ margin: 0 }}>All practice cases</h3>
+          <button onClick={runAll} disabled={suiteBusy || busy}>
+            {suiteBusy ? `Running ${suite.length + 1} of ${CASES.length}…` : "Run all practice cases"}
+          </button>
+        </div>
+        {suite.length > 0 && (
+          <>
+            <p id="suite-summary">
+              Average {(suite.reduce((t, r) => t + r.score, 0) / suite.length).toFixed(1)} / 100 over {suite.length} case(s) · decisions right{" "}
+              {suite.filter((r) => r.expected && r.got.split(" ")[0] === r.expected.split(" ")[0]).length} · answered by the AI model{" "}
+              {suite.filter((r) => r.engine.startsWith("llm:")).length} of {suite.length}
+            </p>
+            <table>
+              <thead>
+                <tr><th>Case</th><th>Expected</th><th>Got</th><th>Score</th><th>Engine</th><th>ms</th></tr>
+              </thead>
+              <tbody>
+                {suite.map((r) => (
+                  <tr key={r.id}><td>{r.id}</td><td>{r.expected}</td><td>{r.got}</td><td>{r.score}</td><td>{r.engine}</td><td>{r.ms}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </>
+        )}
+      </section>
 
       <section className="panel small">
         <h3>API</h3>
