@@ -5,7 +5,7 @@ Entry for **Klymb Vibe Code, Problem 1: Context War**.
 A fictional campus placement office gets a question ("Is Asha eligible for the Nexa drive?") and about 30 short, messy records: final policies and their drafts, addenda, student records, official corrections (some later withdrawn), emails, chat rumours and unrelated noise. The agent decides `eligible`, `ineligible` or `insufficient_info` and cites the **smallest set of records that proves the answer** (1 to 5 ids).
 
 - Live app: https://klymb-context-war-delta.vercel.app (API: `POST https://klymb-context-war-delta.vercel.app/api/context-war`)
-- Deployed commit: _to be added after deployment_
+- Deployed commit: `f32eaa7` on `main` (Vercel deploys every push; later commits change documentation only)
 
 ## API
 

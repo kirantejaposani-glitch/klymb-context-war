@@ -45,7 +45,7 @@ Scores use the official formula: 40 for the decision + 120 × matching ÷ (submi
 Gemini is called only at these 4 points (`node scripts/gemini-review.mjs reviews/milestone-N.md`):
 
 1. Pipeline complete: `reviews/milestone-1.md` (prepared 18 Dec, refreshed with v3 code). Three reviews received 18 Dec; see sections 6, 7 and 8.
-2. Practice-case failures (cases below 0.90 evidence F1): _not reached yet_
+2. Practice-case failures (cases below 0.90 evidence F1): `reviews/milestone-2.md` (prepared 19 Dec from the live run).
 3. Prompt rewrite (old vs new prompt + failure diff): _not reached yet_
 4. Pre-deploy audit (JSON schema, id validation, no secrets): _not reached yet_
 
@@ -121,3 +121,13 @@ Model misses to look at once a full real-model run is in: pc18 (deadline date), 
 ## 10. Live deploy check (19 Dec)
 
 Deployed on Vercel. First live test of the demo case with the key: correct (eligible, D1 D3 D5), but it took 43 s because `gemini-flash-latest` answered 503 "high demand" twice and then timed out before `gemini-flash-lite-latest` answered. Change: lite is now tried first, a busy model hands over to the next model at once instead of waiting, and the per-call timeout is 20 s, so a slow model can't use up the grader's time.
+
+## 11. Full real-model run on the live site (19 Dec)
+
+All 23 cases (demo + 22 practice) run from the page's "Run all practice cases" button against the deployed app with prompt v4 and `gemini-flash-lite-latest`:
+
+- **94.2 / 100 average, 21 / 23 decisions right, 0 invalid answers.**
+- Gemini answered 21 of 23 cases in about 3 s each; 2 cases fell back to the rule engine after Gemini timed out (pc12 still scored 100, pc18 scored 30).
+- Model misses: pc04 (cited one extra record, 88) and pc07 (equal-authority conflict read as ineligible, 48).
+
+These three cases are the input for review checkpoint 2 (`reviews/milestone-2.md`).
