@@ -117,3 +117,7 @@ Result: 93.4 / 100, 20 / 22 decisions right, 0 invalid, but only 10 of 22 cases 
 | A fallback could look like a pass. | Test output now says how many cases Gemini answered and how many used the rule engine, with a warning and the first model error. |
 
 Model misses to look at once a full real-model run is in: pc18 (deadline date), pc13 (compound rule), pc14 (missed one record), pc04 (one extra id).
+
+## 10. Live deploy check (19 Dec)
+
+Deployed on Vercel. First live test of the demo case with the key: correct (eligible, D1 D3 D5), but it took 43 s because `gemini-flash-latest` answered 503 "high demand" twice and then timed out before `gemini-flash-lite-latest` answered. Change: lite is now tried first, a busy model hands over to the next model at once instead of waiting, and the per-call timeout is 20 s, so a slow model can't use up the grader's time.

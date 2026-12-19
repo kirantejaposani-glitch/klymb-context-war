@@ -34,7 +34,8 @@ export function getLlmConfig(): LlmConfig | null {
   }
   const defaults: Record<string, [string, string | null]> = {
     // "-latest" aliases follow Google's current Flash models; if they ever 404, chatJson asks the API which models exist.
-    gemini: ["gemini-flash-latest", "gemini-flash-lite-latest"],
+    // Lite first: on the free tier the full Flash model often answers 503 "high demand", and lite answered correctly in tests.
+    gemini: ["gemini-flash-lite-latest", "gemini-flash-latest"],
     groq: ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"],
     openrouter: ["openai/gpt-oss-120b:free", null],
     openai: ["gpt-4.1-mini", null],
@@ -49,7 +50,7 @@ export function getLlmConfig(): LlmConfig | null {
     fallbackModel: process.env.LLM_FALLBACK_MODEL === "none" ? null : process.env.LLM_FALLBACK_MODEL || df,
     baseUrl,
     thinking: Number(process.env.LLM_THINKING || 2048),
-    timeoutMs: Number(process.env.LLM_TIMEOUT_MS || 28000),
+    timeoutMs: Number(process.env.LLM_TIMEOUT_MS || 20000),
   };
 }
 
@@ -229,6 +230,8 @@ export async function chatJson(
       }
       // Busy (503) or rate-limited (429): wait and try the same model again, up to 2 times, while time allows.
       const busy = /HTTP (429|503)|overloaded|high demand|UNAVAILABLE|RESOURCE_EXHAUSTED/i.test(msg);
+      // With another model still to try, move on at once: a busy model rarely recovers within seconds.
+      if (busy && i + 1 < models.length) continue;
       if (busy && busyTries < 2) {
         const hinted = Number((msg.match(/retryDelay"?\s*:\s*"?(\d+(?:\.\d+)?)s/) || [])[1] || 0) * 1000;
         const wait = hinted || (busyTries === 0 ? 2000 : 5000);

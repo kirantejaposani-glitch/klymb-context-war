@@ -4,7 +4,7 @@ Entry for **Klymb Vibe Code, Problem 1: Context War**.
 
 A fictional campus placement office gets a question ("Is Asha eligible for the Nexa drive?") and about 30 short, messy records: final policies and their drafts, addenda, student records, official corrections (some later withdrawn), emails, chat rumours and unrelated noise. The agent decides `eligible`, `ineligible` or `insufficient_info` and cites the **smallest set of records that proves the answer** (1 to 5 ids).
 
-- Live app: _to be added after deployment_
+- Live app: https://klymb-context-war-delta.vercel.app (API: `POST https://klymb-context-war-delta.vercel.app/api/context-war`)
 - Deployed commit: _to be added after deployment_
 
 ## API
@@ -48,7 +48,7 @@ request ─► normalise (any input shape, exact ids kept)
         ─► fallback: if the model is rate-limited, times out or fails twice, a rule-based engine answers
 ```
 
-- One model call per case (two at most), because the free Gemini tier allows about 10 requests a minute. The default model is `gemini-flash-latest` (Google's current Flash), then `gemini-flash-lite-latest`; if Google retires a model (HTTP 404) the app asks the API which Flash models the key can use. When Gemini is busy (503) or rate-limited (429) the app waits and retries before trying the next model, and only then uses the rule engine. Total time budget 52 s (`maxDuration = 60`).
+- One model call per case (two at most), because the free Gemini tier allows about 10 requests a minute. The default model is `gemini-flash-lite-latest` (fast, rarely overloaded on the free tier), then `gemini-flash-latest`; if Google retires a model (HTTP 404) the app asks the API which Flash models the key can use. When a model is busy (503) or rate-limited (429) the app moves straight to the next model, waits and retries on the last one, and only then uses the rule engine. Total time budget 52 s (`maxDuration = 60`).
 - The page shows a **context diff**: cited proof, records that are true but not needed, and records that were superseded or ignored (struck through, with what replaced them).
 
 ## Run it locally
