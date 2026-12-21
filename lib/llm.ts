@@ -54,6 +54,8 @@ export function getLlmConfig(): LlmConfig | null {
   };
 }
 
+import { ATTR, setUsage, withSpan } from "./tracing";
+
 // Overridable only for local tests against a fake server.
 const GEMINI_BASE = (process.env.GEMINI_BASE_URL || "https://generativelanguage.googleapis.com/v1beta").replace(/\/$/, "");
 
@@ -110,6 +112,8 @@ async function callGemini(cfg: LlmConfig, model: string, system: string, user: s
     if (!(e instanceof LlmError) || !/HTTP 400/.test(e.message) || /API key/i.test(e.message)) throw e;
     data = await postJson(url, { "x-goog-api-key": cfg.apiKey }, body({ temperature: 0, responseMimeType: "application/json" }), timeoutMs);
   }
+  const u = data?.usageMetadata;
+  setUsage(u?.promptTokenCount, u?.candidatesTokenCount, u?.totalTokenCount);
   const parts = data?.candidates?.[0]?.content?.parts ?? [];
   const text = parts
     .filter((p: { thought?: boolean }) => !p.thought)
@@ -134,6 +138,7 @@ async function callOpenAI(cfg: LlmConfig, model: string, system: string, user: s
     },
     timeoutMs
   );
+  setUsage(data?.usage?.prompt_tokens, data?.usage?.completion_tokens, data?.usage?.total_tokens);
   const text = data?.choices?.[0]?.message?.content;
   if (!text) throw new LlmError("empty response", true);
   return text as string;
@@ -208,10 +213,23 @@ export async function chatJson(
     attempts++;
     try {
       const timeout = Math.min(cfg.timeoutMs, left - 1500);
-      const text =
-        cfg.provider === "gemini"
-          ? await callGemini(cfg, model, system, user, schema, timeout, thinking)
-          : await callOpenAI(cfg, model, system, user, timeout);
+      const text = await withSpan(
+        cfg.provider === "gemini" ? "gemini.generate" : "llm.chat",
+        "LLM",
+        {
+          [ATTR.model]: model,
+          [ATTR.provider]: cfg.provider === "gemini" ? "google" : "openai",
+          [ATTR.params]: JSON.stringify({ temperature: 0, thinking }),
+          [ATTR.input]: `${system}\n\n${user}`,
+          [ATTR.inputMime]: "text/plain",
+          [ATTR.outputMime]: "application/json",
+        },
+        () =>
+          cfg.provider === "gemini"
+            ? callGemini(cfg, model, system, user, schema, timeout, thinking)
+            : callOpenAI(cfg, model, system, user, timeout),
+        (t) => t
+      );
       const json = extractJson(text);
       workingModel = model;
       return { json, model, attempts, errors };

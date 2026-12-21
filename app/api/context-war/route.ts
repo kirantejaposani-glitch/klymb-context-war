@@ -1,6 +1,7 @@
 import { analyze } from "@/lib/pipeline";
 import { normalizeRequest } from "@/lib/normalize";
 import { CORS, readBody } from "@/lib/http";
+import { ATTR, flushTraces, withSpan } from "@/lib/tracing";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -10,7 +11,14 @@ export const maxDuration = 60;
 export async function POST(req: Request) {
   const body = await readBody(req);
   const c = normalizeRequest(body);
-  const a = await analyze(c);
+  const a = await withSpan(
+    "context-war.case",
+    "CHAIN",
+    { [ATTR.input]: JSON.stringify({ case_id: c.caseId, question: c.question, documents: c.docs.length }), "context_war.endpoint": "official" },
+    () => analyze(c),
+    (r) => JSON.stringify({ decision: r.decision, evidence: r.evidence, engine: r.engine })
+  );
+  await flushTraces();
   console.log(JSON.stringify({ case: c.caseId, docs: c.docs.length, decision: a.decision, evidence: a.evidence, engine: a.engine, calls: a.calls, guardMutations: a.guardMutations, ms: a.ms, notes: a.notes }));
   return Response.json({ decision: a.decision, evidence: a.evidence }, { headers: CORS });
 }
